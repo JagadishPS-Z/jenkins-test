@@ -1,4 +1,4 @@
-public class Main {
+public class MainFile {
 
     public static int add(int a, int b) {
         return a + b;
